@@ -2,3 +2,4 @@
 
 - 2025-05-11: add tests for the allowlist
 - 2025-05-12: add pinata upload helper
+- 2025-05-12: configure hardhat network
