@@ -4,3 +4,4 @@
 - 2025-05-12: add pinata upload helper
 - 2025-05-12: configure hardhat network
 - 2025-05-12: fix royalty calculation
+- 2025-05-14: reduce contract size
