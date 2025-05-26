@@ -6,3 +6,4 @@
 - 2025-05-12: fix royalty calculation
 - 2025-05-14: reduce contract size
 - 2025-05-14: wire up wallet connect
+- 2025-05-26: document deployment steps
