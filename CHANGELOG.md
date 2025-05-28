@@ -9,3 +9,4 @@
 - 2025-05-26: document deployment steps
 - 2025-05-27: add tests for the allowlist
 - 2025-05-27: wire up wallet connect
+- 2025-05-28: configure hardhat network
