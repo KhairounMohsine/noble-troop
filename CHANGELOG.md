@@ -10,3 +10,4 @@
 - 2025-05-27: add tests for the allowlist
 - 2025-05-27: wire up wallet connect
 - 2025-05-28: configure hardhat network
+- 2025-05-28: style landing page
